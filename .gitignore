@@ -1,0 +1,9 @@
+# Archivos compilados por NetBeans
+/build/
+/dist/
+
+# Archivos privados de NetBeans
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/nb-gradle/
